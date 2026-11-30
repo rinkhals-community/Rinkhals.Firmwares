@@ -176,9 +176,9 @@
       ]
     },
     {
-      "version": "2.7.3.7",
+      "version": "2.7.3.5",
       "date": 1793728847,
-      "changes": "",
+      "changes": "Anycubic lists this update as 2.7.3.7, but the printer reports 2.7.3.5 after installing it.",
       "md5": "caae7e4a795e63c829a1bc55b33d6f95",
       "url": "https://rinkhals.firmwareforge.org/firmware/Kobra%20S1/KS1_2.7.3.7.swu",
       "supported_models": [
