@@ -104,6 +104,16 @@
       "supported_models": [
         "K3M"
       ]
+    },
+    {
+      "version": "2.5.3.4",
+      "date": 1793060760,
+      "changes": "",
+      "md5": "b0740c8b88bae4754c53143476701697",
+      "url": "https://rinkhals.firmwareforge.org/firmware/Kobra%203%20Max/K3M_2.5.3.4.swu",
+      "supported_models": [
+        "K3M"
+      ]
     }
   ]
 }
